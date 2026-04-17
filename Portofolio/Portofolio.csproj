@@ -23,6 +23,7 @@
 
   <ItemGroup>
     <Folder Include="DTOs\Auth\" />
+    <Folder Include="UML Diagram\" />
     <Folder Include="Services\" />
     <Folder Include="Http\" />
     <Folder Include="Migrations\" />
